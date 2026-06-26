@@ -1,0 +1,6 @@
+{
+  "name": "Network Pro Scanner & Toolkit",
+  "description": "Network Pro is a powerful network discovery, subnet audit, CCTV port scanner, and device inventory manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
